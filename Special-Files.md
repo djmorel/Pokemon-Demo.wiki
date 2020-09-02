@@ -47,7 +47,7 @@ Lines 4 and onward: NPC information in format of "CharacterInfo file path" + ":"
 
 ## WorldMap
 ### Location
-[src/Assets/WorldMaps](https://github.com/djmorel/Pokemon-Demo/tree/master/src/Assets/WorldMaps)
+[src/Assets/WorldMaps/](https://github.com/djmorel/Pokemon-Demo/tree/master/src/Assets/WorldMaps)
 
 ### Description
 Contains information on how to build the world elements within a map. Note that each row of the WorldMap MUST have the same number of columns as each other. Also note that spaces are ignored during WorldManager::readMap(), so they can be used by the designer for organization (it is recommended to remove spaces after designing so to reduce the number of read bytes and improve the read's performance).
